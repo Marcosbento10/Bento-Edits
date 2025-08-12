@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vídeos Editados - Marcos Bento</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0; padding: 0;
+      background: #121212;
+      color: #eee;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: #1f1f1f;
+      padding: 20px;
+      text-align: center;
+      font-size: 2em;
+      font-weight: bold;
+      letter-spacing: 2px;
+      border-bottom: 2px solid #ff3c00;
+    }
+    nav {
+      background: #222;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: #eee;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #ff3c00;
+    }
+    section {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+    h2 {
+      border-bottom: 3px solid #ff3c00;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+    /* Home / Apresentação */
+    #home p {
+      font-size: 1.2em;
+      line-height: 1.6;
+      max-width: 650px;
+      margin: auto;
+      text-align: center;
+    }
+    /* Serviços */
+    #services ul {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 20px;
+    }
+    #services li {
+      background: #222;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 8px #ff3c00aa;
+      font-weight: 600;
+      text-align: center;
+    }
+    /* Portfólio */
+    #portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+      gap: 20px;
+    }
+    #portfolio img {
+      width: 100%;
+      border-radius: 8px;
+      cursor: pointer;
+      box-shadow: 0 0 10px #ff3c00aa;
+      transition: transform 0.3s ease;
+    }
+    #portfolio img:hover {
+      transform: scale(1.05);
+    }
+    /* Preços */
+    #prices table {
+      width: 100%;
+      border-collapse: collapse;
+      color: #eee;
+    }
+    #prices th, #prices td {
+      border: 1px solid #ff3c00;
+      padding: 12px 15px;
+      text-align: center;
+    }
+    #prices th {
+      background: #ff3c00;
+      color: #121212;
+    }
+    /* Contato */
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 10px;
+      border-radius: 6px;
+      border: none;
+      font-size: 1em;
+    }
+    button {
+      background: #ff3c00;
+      color: #121212;
+      font-weight: 700;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    button:hover {
+      background: #e23600;
+    }
+    /* Rodapé */
+    footer {
+      text-align: center;
+      padding: 20px 10px;
+      background: #1f1f1f;
+      color: #bbb;
+      font-size: 0.9em;
+      margin-top: 50px;
+    }
+    /* Responsividade */
+    @media(max-width: 600px) {
+      nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+      #services ul {
+        grid-template-columns: 1fr;
+      }
+      #portfolio {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  Marcos Bento - Vídeos Editados
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#services">Serviços</a>
+  <a href="#portfolio">Portfólio</a>
+  <a href="#prices">Preços</a>
+  <a href="#contact">Contato</a>
+</nav>
+
+<section id="home">
+  <h2>Bem-vindo!</h2>
+  <p>Quer vídeos editados com qualidade profissional? Você está no lugar certo! Eu sou o Marcos Bento e ofereço edições incríveis para reels, YouTube, Twitch e muito mais.</p>
+</section>
+
+<section id="services">
+  <h2>Serviços</h2>
+  <ul>
+    <li>Cortes e Montagens Rápidas</li>
+    <li>Efeitos Visuais e Transições</li>
+    <li>Legendas Personalizadas</li>
+    <li>Vídeos para Redes Sociais</li>
+    <li>Edição Completa para YouTube</li>
+  </ul>
+</section>
+
+<section id="portfolio">
+  <h2>Portfólio</h2>
+  <!-- Troque as imagens pelos seus exemplos -->
+  <img src="https://via.placeholder.com/400x225?text=Vídeo+Edit+1" alt="Exemplo de edição 1" />
+  <img src="https://via.placeholder.com/400x225?text=Vídeo+Edit+2" alt="Exemplo de edição 2" />
+  <img src="https://via.placeholder.com/400x225?text=Vídeo+Edit+3" alt="Exemplo de edição 3" />
+  <img src="https://via.placeholder.com/400x225?text=Vídeo+Edit+4" alt="Exemplo de edição 4" />
+</section>
+
+<section id="prices">
+  <h2>Preços</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Serviço</th>
+        <th>Valor</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Cortes Simples</td>
+        <td>R$ 50,00</td>
+      </tr>
+      <tr>
+        <td>Edição Completa</td>
+        <td>R$ 150,00</td>
+      </tr>
+      <tr>
+        <td>Efeitos e Transições</td>
+        <td>R$ 100,00</td>
+      </tr>
+      <tr>
+        <td>Vídeos para Redes Sociais</td>
+        <td>R$ 80,00</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="contact">
+  <h2>Contato</h2>
+  <form action="mailto:marcosbento@email.com" method="post" enctype="text/plain">
+    <input type="text" name="nome" placeholder="Seu nome" required />
+    <input type="email" name="email" placeholder="Seu melhor e-mail" required />
+    <textarea name="mensagem" rows="5" placeholder="Como posso ajudar?" required></textarea>
+    <button type="submit">Enviar Mensagem</button>
+  </form>
+  <p style="text-align:center; margin-top: 20px;">
+    Ou fale direto comigo:<br />
+    <a href="https://wa.me/5511999999999" target="_blank" style="color:#ff3c00;">WhatsApp</a> |
+    <a href="https://instagram.com/marcosbento" target="_blank" style="color:#ff3c00;">Instagram</a>
+  </p>
+</section>
+
+<footer>
+  © 2025 Marcos Bento - Todos os direitos reservados
+</footer>
+
+</body>
+</html>
